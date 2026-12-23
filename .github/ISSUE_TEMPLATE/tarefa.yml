@@ -1,0 +1,24 @@
+name: Função ou melhoria
+description: Algo novo ou que pode ficar melhor
+labels: [enhancement]
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: O que deve mudar e para quem.
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Está pronto quando
+      description: Resultados que dá para conferir.
+      placeholder: "- [ ] "
+    validations:
+      required: true
+  - type: textarea
+    id: areas
+    attributes:
+      label: Áreas afetadas
+      description: Telas, pastas ou partes compartilhadas (banco, API, autenticação, dependências).

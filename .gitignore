@@ -1,0 +1,17 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Configuração pessoal do Claude
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/worktrees/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log

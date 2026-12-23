@@ -1,0 +1,4 @@
+# Mesmo fim de linha em Windows, macOS e Linux, para evitar diffs falsos
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
