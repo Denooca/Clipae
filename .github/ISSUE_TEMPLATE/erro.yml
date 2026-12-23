@@ -1,0 +1,25 @@
+name: Erro
+description: Algo que não funciona como deveria
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Não inclua senhas, chaves nem dados pessoais. As issues podem ser públicas.
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: "1. "
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: O que aconteceu e o que era esperado
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Navegador, sistema, versão ou commit.
